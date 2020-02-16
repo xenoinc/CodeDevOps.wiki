@@ -1,4 +1,4 @@
-Git Commandline Helpers
+Git Commands
 * [[GitCheckout]]
 * [[GitCommit]]
 * [[GitPrune]]
