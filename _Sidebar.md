@@ -1,2 +1,2 @@
 Git Commands
-* [GitCommit]
+* [[GitCommit]]
