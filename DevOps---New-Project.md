@@ -1,4 +1,3 @@
-# DevOps - New Project
 Create a project workspace based on Xeno Innovation's based project structure.
 
 ## Work In Progress
