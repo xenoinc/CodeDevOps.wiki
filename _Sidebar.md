@@ -1,4 +1,4 @@
-## Git Commandline Helpers
+Git Commandline Helpers
 * [[GitCheckout]]
 * [[GitCommit]]
 * [[GitPrune]]
@@ -7,5 +7,5 @@
 * [[GitStatus]]
 * [[GitSync]]
 
-## DevOps Helpers
-* [[DevOps - New Project]] (_work in progress_)
+DevOps Helpers
+* [[DevOps - New Project]]
