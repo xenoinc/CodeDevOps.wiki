@@ -11,4 +11,4 @@ GitPull -u          ; Pull merging unrelated histories
 
 ## TODO
 * Pulls branch and sets tracking so you can simply execute, ``git push`` next time GitPull "NotOrigin" -track
-* Story #18 - After pulling check for "fatal: refusing to merge unrelated histories" and suggest '-u' switch.
+* [Story #18](https://github.com/xenoinc/XenoDevOps/issues/18) - After pulling check for "fatal: refusing to merge unrelated histories" and suggest '-u' switch.
