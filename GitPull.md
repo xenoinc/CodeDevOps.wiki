@@ -1,3 +1,7 @@
+Performs ``git pull`` from ``origin`` by default. You may also supply another remote if different.
+
+If your remote has unrelated histories you may use the ``-u`` switch to resolve this.
+
 ## Usage
 ```
 GitPull             ; Pulls current branch defaulting remote to "origin"
@@ -7,4 +11,4 @@ GitPull -u          ; Pull merging unrelated histories
 
 ## TODO
 * Pulls branch and sets tracking so you can simply execute, ``git push`` next time GitPull "NotOrigin" -track
-* After pulling check for "fatal: refusing to merge unrelated histories" and suggest '-u' switch.
+* Story #18 - After pulling check for "fatal: refusing to merge unrelated histories" and suggest '-u' switch.
