@@ -17,10 +17,25 @@ git push
 
 ### Push to specified remote
 ```powershell
-[MyBranch]> GitPush -remote "private"
+[MyBranch]> GitPush -r "private"
 ```
 
 Replaces
 ```powershell
 [MyBranch]> git push --progress "private" "MyBranch:MyBranch"
+```
+
+### Push and set Tracking
+```powershell
+GitPush -t
+```
+
+### Push to specified remote with tracking
+```powershell
+GitPush -r <REMOTE> -t
+```
+
+Replaces:
+```
+git push -u --progress "REMOTE" "BRANCH"
 ```
