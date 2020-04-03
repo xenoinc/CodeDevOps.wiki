@@ -1,3 +1,21 @@
+Merges your current branch with another branch.
+
+As a general rule of thumb, always sync up your branch with ``develop`` prior to the Pull Request. So we converted 4 commands into one so you no longer have to keep typing nonsense.
+
+### Xeno-DevOps Solution
+```powershell
+[feature/MyBranch]> GitSync
+Sync complete!
+```
+
+### Old Stinky Method
+```powershell
+[feature-MyBranch]> git checkout develop
+[develop]> git pull
+[develop]> git checkout feature-MyBranch
+[feature-MyBranch]> git merge develop
+```
+
 ## Use Case Examples
 Use wants to sync their current branch with...
 
