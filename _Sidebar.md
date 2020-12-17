@@ -10,5 +10,5 @@ Git Commands
 DevOps Helpers
 * [[DevOps - New Project]]
 
-Coding and Standards
+[[Coding and Standards]]
 * [[CnD NetStandard Path]]
