@@ -11,5 +11,5 @@ DevOps Helpers
 * [[DevOps - New Project]]
 
 [[Coding and Standards]]
-* [[CnD NetStandard Path]]
+* [[NetStandard Path]]
 * [[EditorConfig]]
