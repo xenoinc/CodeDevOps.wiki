@@ -9,3 +9,6 @@ Git Commands
 
 DevOps Helpers
 * [[DevOps - New Project]]
+
+Coding and Standards
+* [[Rule - NetStandard Path]]
