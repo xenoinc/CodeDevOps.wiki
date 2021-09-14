@@ -48,61 +48,67 @@ csharp_indent_case_contents = true
 csharp_indent_case_contents_when_block = true
 
 ## Formatting - new line options
+### Require braces to be on a new line for (also known as "Allman" style)
+###   accessors, methods, object_collection, control_blocks, types, properties, lambdas
+csharp_new_line_before_open_brace = all
 csharp_new_line_before_catch = true
 csharp_new_line_before_else = true
-### Require braces to be on a new line for (also known as "Allman" style)
-csharp_new_line_before_open_brace = accessors, methods, object_collection, control_blocks, types, properties, lambdas
+csharp_new_line_before_finally = true
+csharp_new_line_before_members_in_object_initializers = true
+csharp_new_line_before_members_in_anonymous_types = true
+csharp_new_line_between_query_expression_clauses = true
 
-## Spaces
-csharp_space_after_cast = false
-## #require a space before the colon for bases or interfaces in a type declaration
-## csharp_space_after_colon_in_inheritance_clause = true
-## #require a space after a keyword in a control flow statement such as a for loop
-## csharp_space_after_keywords_in_control_flow_statements = true
-## #require a space before the colon for bases or interfaces in a type declaration
-## csharp_space_before_colon_in_inheritance_clause = true
-## #remove space within empty argument list parentheses
-## csharp_space_between_method_call_empty_parameter_list_parentheses = false
-## #remove space between method call name and opening parenthesis
-## csharp_space_between_method_call_name_and_opening_parenthesis = false
-## #do not place space characters after the opening parenthesis and before the closing parenthesis of a method call
-## csharp_space_between_method_call_parameter_list_parentheses = false
-## #remove space within empty parameter list parentheses for a method declaration
-## csharp_space_between_method_declaration_empty_parameter_list_parentheses = false
-## #place a space character after the opening parenthesis and before the closing parenthesis of a method declaration parameter list.
-## csharp_space_between_method_declaration_parameter_list_parentheses = false
+## Known issue below, use `all`
+## ### Require braces to be on a new line for (also known as "Allman" style)
+## csharp_new_line_before_open_brace = accessors, methods, object_collection, control_blocks, types, properties, lambdas
 
+## Generic
 dotnet_sort_system_directives_first = true
+dotnet_separate_import_directive_groups = false
 
-## Naming Conventions
+dotnet_style_allow_multiple_blank_lines_experimental = false
+dotnet_style_allow_statement_immediately_after_block_experimental = false
 
 ### Alt to LicenseHeader extension
-# file_header_template = Copyright Xeno Innovations, Inc. 2020
+# file_header_template = Copyright Xeno Innovations, Inc. 2021
 
-### Async methods should have "Async" suffix
+## Naming Conventions
+### Async methods must use "Async" suffix
 dotnet_naming_rule.async_methods_end_in_async.symbols = any_async_methods
 dotnet_naming_rule.async_methods_end_in_async.style = end_in_async
 dotnet_naming_rule.async_methods_end_in_async.severity = error
-# dotnet_naming_rule.async_methods_end_in_async.severity = suggestion
-
 dotnet_naming_symbols.any_async_methods.applicable_kinds = method
 dotnet_naming_symbols.any_async_methods.applicable_accessibilities = *
 dotnet_naming_symbols.any_async_methods.required_modifiers = async
-
 dotnet_naming_style.end_in_async.capitalization = pascal_case
 dotnet_naming_style.end_in_async.required_prefix =
 dotnet_naming_style.end_in_async.required_suffix = Async
 dotnet_naming_style.end_in_async.word_separator =
 
-### Interfaces
-dotnet_naming_rule.interface_should_be_begins_with_i.severity = suggestion
-dotnet_naming_rule.interface_should_be_begins_with_i.symbols = interface
-dotnet_naming_rule.interface_should_be_begins_with_i.style = begins_with_i
+### private fields should use prefix with an underscore
+dotnet_naming_rule.private_members_with_underscore.symbols  = private_fields
+dotnet_naming_rule.private_members_with_underscore.style    = prefix_underscore
+dotnet_naming_rule.private_members_with_underscore.severity = warning
+dotnet_naming_symbols.private_fields.applicable_kinds       = field
+dotnet_naming_symbols.private_fields.applicable_accessibilities = private
+dotnet_naming_style.prefix_underscore.capitalization = camel_case
+dotnet_naming_style.prefix_underscore.required_prefix = _
 
+### Constant fields must use PascalCase
+dotnet_naming_rule.constant_fields_should_be_pascal_case.symbols  = constant_fields
+dotnet_naming_rule.constant_fields_should_be_pascal_case.severity = error
+dotnet_naming_rule.constant_fields_should_be_pascal_case.style    = pascal_case_style
+dotnet_naming_symbols.constant_fields.applicable_kinds   = field
+dotnet_naming_symbols.constant_fields.required_modifiers = const
+dotnet_naming_style.pascal_case_style.capitalization = pascal_case
+
+### Interfaces must have an I suffix
+dotnet_naming_rule.interface_should_be_begins_with_i.symbols = interface
+dotnet_naming_rule.interface_should_be_begins_with_i.severity = error
+dotnet_naming_rule.interface_should_be_begins_with_i.style = begins_with_i
 dotnet_naming_symbols.interface.applicable_kinds = interface
 dotnet_naming_symbols.interface.applicable_accessibilities = public, internal, private, protected, protected_internal, private_protected
 dotnet_naming_symbols.interface.required_modifiers =
-
 dotnet_naming_style.begins_with_i.capitalization = pascal_case
 dotnet_naming_style.begins_with_i.required_prefix = I
 dotnet_naming_style.begins_with_i.required_suffix =
