@@ -4,9 +4,7 @@
 
 A generic framework for projects (i.e. C#, PHP, etc.) to be able to get the latest build framework, update dependencies, and compile code at its core. The ability to interact with the test framework from command line would be helpful for backend services - _setup, execute, and tear down automated tests_.
 
-## Commands
-
-### Basic Framework Commands
+## Basic Framework Commands
 
 | Command | Description |
 |-|-|
@@ -16,9 +14,9 @@ A generic framework for projects (i.e. C#, PHP, etc.) to be able to get the late
 | `SetupAT` | Setup automated tests. Create the test database, create DDL, apply DML. |
 | `TeardownAT` | Tear down the automated tests and clear folders. Delete the test database from the system. |
 
-### Advanced Commands
+## Advanced Commands
 
-#### Create Software Development Kit
+### Create Software Development Kit
 
 Create SDK will package up your Compiled Code into a ZIP file which is later consumed by other projects in their respective, "/lib/2nd_Party/<ProjName>/" folder.
 
@@ -31,7 +29,7 @@ Outputs:
 * `sdk_version.txt`
 * Copies to, `"$(ArtifactsDir)\Build $(AppVersion)\SDK"`
 
-#### Building Code
+### Building Code
 
 ```
 BuildAndDeploy
@@ -44,5 +42,25 @@ CompileCode
 CompileDevCode
 ```
 
-#### Database
+### Database
 
+#### Generic database
+
+| Command | Description |
+|-|-|
+| CompileDb | |
+| CompileDbCode | |
+| CleanDbOutput | |
+| DropDB | |
+| DataDictionary | |
+| ValidateDb | |
+  
+#### Migrator
+
+| Command | Description |
+|-|-|
+| MigratorCompile | Compile the database |
+| MigratorCompileDefault | Compile the database |
+| MigratorNamespace | |
+| MigratorSQLCop | |
+| MigratorSQLiteCop | |
