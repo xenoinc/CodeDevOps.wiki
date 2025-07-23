@@ -31,16 +31,14 @@ Outputs:
 
 ### Building Code
 
-```
-BuildAndDeploy
-BuildWithAllTests
-BuildWithTests
-  
-CleanOutput
-  
-CompileCode
-CompileDevCode
-```
+| Command | Description |
+|-|-|
+| BuildAndDeploy | |
+| BuildWithAllTests | |
+| BuildWithTests | |
+| CleanOutput | |
+| CompileCode | |
+| CompileDevCode | |
 
 ### Database
 
