@@ -64,3 +64,36 @@ CompileDevCode
 | MigratorNamespace | |
 | MigratorSQLCop | |
 | MigratorSQLiteCop | |
+
+### Automated Testing
+
+The following targets are used to kick off and tear down your automated testing environments
+
+| Command | Description |
+|-|-|
+| SetupAT | |
+| SetupAutomatedTests | |
+| ExecuteAT | |
+| ExecuteATCI | |
+| ExecuteAutomatedTests | |
+| ExecutedIntegrationTests | |
+| ExecuteIT | |
+| ExecuteITCI | |
+| RunUnitTests | |
+| RunDevUnitTests | |
+| TearDownAT | |
+
+### Installer
+The following targets will create an installer package for you.
+
+> **NOTE:** You must have NSIS, WIX, or Inno installer installed on your machine. The example below is coded for NSIS, so the command names may need updated.
+
+| Command | Description |
+|-|-|
+| CreateInstallers | Create installer executables (_i.e. exe, msi, deb, rpm, etc._) |
+| CreateCD | Generate an .iso image (_if applicable_) |
+| CompileNsi | Compile the NSIS script |
+| UpdateNsiFile | Update NSIS script's Copyright and version info, etc. |
+| StageInstaller | |
+| InstallLocal | |
+| InstallServer | |
